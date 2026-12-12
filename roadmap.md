@@ -3,3 +3,5 @@
 - [x] Verify KPI settings persistence and calculations.
 - [x] Fix KPI selection save/read tenant mismatch and verify deselection persists.
 - [x] Keep deselected KPI roster candidates available and verify saving, reloading, and reselecting.- [x] Monthly per-employee targets (contracts sold, documents submitted) with Telegram progress messages.
+- [x] Add Ibrohimov Ahmadillo's October 2026 salary of 2,400,000 UZS.
+- [x] Add and verify Ibrohimov Ahmadillo's November 2026 salary of 2,400,000 UZS.
