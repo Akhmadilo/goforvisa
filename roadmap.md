@@ -5,3 +5,11 @@
 - [x] Keep deselected KPI roster candidates available and verify saving, reloading, and reselecting.- [x] Monthly per-employee targets (contracts sold, documents submitted) with Telegram progress messages.
 - [x] Add Ibrohimov Ahmadillo's October 2026 salary of 2,400,000 UZS.
 - [x] Add and verify Ibrohimov Ahmadillo's November 2026 salary of 2,400,000 UZS.
+- [ ] Add November salaries for Doston and Bekhruz after confirming image amounts; resolve translator entry.
+- [ ] Add 80 USD to Ahmadillo's November salary, preserving unpaid status.
+- [ ] Fill cleaning employee salaries through November and record outstanding salary payments except Ahmadillo.
+- [ ] Fill missing rent, Wifi, Utilities and telephone expenses through November; add October Ticket expense of 4,500,000 UZS and payments.
+- [ ] Verify all financial changes and report any unresolved inputs.
+- [ ] Include confirmed November bonuses and adjust salary deduction so Doston receives exactly 3,820,000 UZS and Bekhruz exactly 1,370,000 UZS; close both payments.
+- [ ] Add separate November translator expense of 575,000 UZS and payment.
+- [ ] Apply confirmed Utilities amount: 200,000 UZS each for October and November; record both paid.
